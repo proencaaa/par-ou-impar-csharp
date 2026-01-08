@@ -1,0 +1,21 @@
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\bin\Debug\QualquerCoisaAi.exe.config
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\bin\Debug\QualquerCoisaAi.exe
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\bin\Debug\QualquerCoisaAi.pdb
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.csproj.AssemblyReference.cache
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.Form1.resources
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.Properties.Resources.resources
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.csproj.GenerateResource.cache
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.csproj.CoreCompileInputs.cache
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.exe
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.pdb
+C:\Users\EtecVAV\Desktop\Véia\QualquerCoisaAi\bin\Debug\QualquerCoisaAi.exe.config
+C:\Users\EtecVAV\Desktop\Véia\QualquerCoisaAi\bin\Debug\QualquerCoisaAi.exe
+C:\Users\EtecVAV\Desktop\Véia\QualquerCoisaAi\bin\Debug\QualquerCoisaAi.pdb
+C:\Users\EtecVAV\Desktop\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.csproj.AssemblyReference.cache
+C:\Users\EtecVAV\Desktop\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.Form1.resources
+C:\Users\EtecVAV\Desktop\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.Properties.Resources.resources
+C:\Users\EtecVAV\Desktop\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.csproj.GenerateResource.cache
+C:\Users\EtecVAV\Desktop\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.csproj.CoreCompileInputs.cache
+C:\Users\EtecVAV\Desktop\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.exe
+C:\Users\EtecVAV\Desktop\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.pdb
+E:\2M\Desenvolvimento de Sistema\Véia\QualquerCoisaAi\obj\Debug\QualquerCoisaAi.PAReIMPAR.resources
